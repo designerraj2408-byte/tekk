@@ -9,55 +9,52 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/inner.css?v=1">
 </head>
 <body data-page="career">
 
-<main class="container">
-  <nav class="crumbs"><a href="index.html">Home</a> / <span>Career</span></nav>
-
-  <section class="hero photo">
-    <div class="hero-copy">
-      <h1>Careers at Tekzow</h1>
-      <p class="lead">Build your career, work on real projects and grow with a high-performing team.</p>
-      <div class="actions"><a href="#jobs" class="btn btn-primary">See Open Roles <i data-lucide="arrow-right"></i></a></div>
-    </div>
-    <div class="hero-art"></div>
-    <div class="hero-photo" style="--pos:center 30%"><img src="assets/img/hero-careers.webp" alt="Tekzow team collaborating on a laptop"></div>
-    <div class="glass float d2" style="right:24px;bottom:22px"><span class="ic"><i data-lucide="heart-handshake"></i></span><div>Great Culture<small>Flexible work</small></div></div>
-  </section>
-
-  <section>
-    <div class="grid g4" data-stagger>
-      <div class="card tile"><div class="ic-box"><i data-lucide="shield-check"></i></div><h4>Real-World Projects</h4></div>
-      <div class="card tile"><div class="ic-box"><i data-lucide="chart-no-axes-column-increasing"></i></div><h4>Learning &amp; Growth</h4></div>
-      <div class="card tile"><div class="ic-box"><i data-lucide="clock"></i></div><h4>Flexible Work Culture</h4></div>
-      <div class="card tile"><div class="ic-box"><i data-lucide="users"></i></div><h4>Great Team</h4></div>
-    </div>
-  </section>
-
-  <section id="jobs">
-    <div class="sec-head reveal"><h2 class="sec-title">Open Positions</h2></div>
-    <div class="tabs reveal" data-filter-group="#job-list">
-      <button class="tab active" data-filter="all">All (5)</button>
-      <button class="tab" data-filter="dev">Development (2)</button>
-      <button class="tab" data-filter="marketing">Marketing (1)</button>
-      <button class="tab" data-filter="design">Design (1)</button>
-      <button class="tab" data-filter="education">Education (1)</button>
-    </div>
-    <div class="jobs-wrap">
-      <div id="job-list" data-stagger>
-        <div class="card job" data-cat="dev"><div class="ic-box"><i data-lucide="code-xml"></i></div><div class="info"><h4>Full Stack Developer</h4><span><i data-lucide="map-pin"></i>Bengaluru • Full-time</span></div><a href="contact.html" class="btn btn-outline btn-sm">Apply Now <i data-lucide="arrow-right"></i></a></div>
-        <div class="card job" data-cat="marketing"><div class="ic-box"><i data-lucide="megaphone"></i></div><div class="info"><h4>Digital Marketing Executive</h4><span><i data-lucide="map-pin"></i>Bengaluru • Full-time</span></div><a href="contact.html" class="btn btn-outline btn-sm">Apply Now <i data-lucide="arrow-right"></i></a></div>
-        <div class="card job" data-cat="design"><div class="ic-box"><i data-lucide="pen-tool"></i></div><div class="info"><h4>UI/UX Designer</h4><span><i data-lucide="map-pin"></i>Bengaluru • Full-time</span></div><a href="contact.html" class="btn btn-outline btn-sm">Apply Now <i data-lucide="arrow-right"></i></a></div>
-        <div class="card job" data-cat="dev"><div class="ic-box"><i data-lucide="smartphone"></i></div><div class="info"><h4>React Native Developer</h4><span><i data-lucide="map-pin"></i>Bengaluru • Full-time</span></div><a href="contact.html" class="btn btn-outline btn-sm">Apply Now <i data-lucide="arrow-right"></i></a></div>
-        <div class="card job" data-cat="education"><div class="ic-box"><i data-lucide="bot"></i></div><div class="info"><h4>STEM &amp; Robotics Trainer</h4><span><i data-lucide="map-pin"></i>Bengaluru • Part-time</span></div><a href="contact.html" class="btn btn-outline btn-sm">Apply Now <i data-lucide="arrow-right"></i></a></div>
+<main>
+  <section class="p-hero curve" style="--h:200;--fade:60%;--lead:calc(320 * var(--u))">
+    <div class="p-photo" style="--pw:50%;--pos:50% 22%"><img src="assets/img/inner/careers.webp" alt="Three Tekzow teammates working at a laptop"></div>
+    <div class="p-panel"></div>
+    <div class="w">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Career</span></nav>
+      <div class="p-copy">
+        <h1>Careers at Tekzow</h1>
+        <p class="lead">Build your career, work on real projects and grow with a high-performing team.</p>
       </div>
-      <aside class="card cta-card reveal" style="--d:.2s">
-        <i data-lucide="send"></i>
-        <h3>Don't see a match?</h3>
-        <p>We're always looking for talented people. Send us your resume.</p>
-        <a href="mailto:careers@tekzow.com" class="btn btn-primary">Send Resume <i data-lucide="arrow-right"></i></a>
-      </aside>
+    </div>
+  </section>
+
+  <section class="w sec tight">
+    <div class="gr c4 fold" data-stagger>
+      <div class="box tl lift"><i data-lucide="shield-check"></i>Real-World Projects</div>
+      <div class="box tl lift"><img src="assets/img/home/icon-growth.webp" alt="">Learning &amp; Growth</div>
+      <div class="box tl lift"><i data-lucide="clock"></i>Flexible Work Culture</div>
+      <div class="box tl lift"><i data-lucide="users"></i>Great Team</div>
+    </div>
+  </section>
+
+  <section class="w sec tight" id="jobs">
+    <h2 class="t reveal">Open Positions</h2>
+    <div class="jobs">
+      <div>
+        <div class="tabs reveal" data-filter-group="#job-list">
+          <button class="tab active" data-filter="all">All (5)</button>
+          <button class="tab" data-filter="dev">Development (2)</button>
+          <button class="tab" data-filter="marketing">Marketing (1)</button>
+          <button class="tab" data-filter="design">Design (1)</button>
+          <button class="tab" data-filter="education">Education (1)</button>
+        </div>
+        <div class="list" id="job-list" data-stagger>
+        <div class="box job lift" data-cat="dev"><div class="chip"><i data-lucide="code-xml"></i></div><div><h3>Full Stack Developer</h3><span>Bengaluru &nbsp;•&nbsp; Full-time</span></div><a href="contact.html" aria-label="Apply for Full Stack Developer">Apply Now <i data-lucide="arrow-right"></i></a></div>
+        <div class="box job lift" data-cat="marketing"><div class="chip"><i data-lucide="megaphone"></i></div><div><h3>Digital Marketing Executive</h3><span>Bengaluru &nbsp;•&nbsp; Full-time</span></div><a href="contact.html" aria-label="Apply for Digital Marketing Executive">Apply Now <i data-lucide="arrow-right"></i></a></div>
+        <div class="box job lift" data-cat="design"><div class="chip"><i data-lucide="pen-tool"></i></div><div><h3>UI/UX Designer</h3><span>Bengaluru &nbsp;•&nbsp; Full-time</span></div><a href="contact.html" aria-label="Apply for UI/UX Designer">Apply Now <i data-lucide="arrow-right"></i></a></div>
+        <div class="box job lift" data-cat="dev"><div class="chip"><i data-lucide="smartphone"></i></div><div><h3>React Native Developer</h3><span>Bengaluru &nbsp;•&nbsp; Full-time</span></div><a href="contact.html" aria-label="Apply for React Native Developer">Apply Now <i data-lucide="arrow-right"></i></a></div>
+        <div class="box job lift" data-cat="education"><div class="chip"><i data-lucide="bot"></i></div><div><h3>STEM &amp; Robotics Trainer</h3><span>Bengaluru &nbsp;•&nbsp; Part-time</span></div><a href="contact.html" aria-label="Apply for STEM &amp; Robotics Trainer">Apply Now <i data-lucide="arrow-right"></i></a></div>
+        </div>
+      </div>
+      <aside class="box resume reveal" style="--d:.15s"><i data-lucide="send"></i><h3>Don't see a match?</h3><p>We're always looking for talented people. Send us your resume.</p><a href="mailto:careers@tekzow.com" class="h-btn">Send Resume <i data-lucide="arrow-right"></i></a></aside>
     </div>
   </section>
 </main>

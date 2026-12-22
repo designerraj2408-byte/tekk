@@ -9,74 +9,62 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/inner.css?v=1">
 </head>
 <body data-page="education">
 
-<main class="container">
-  <nav class="crumbs"><a href="index.html">Home</a> / <a href="teklms.html">Education</a> / <span>STEMHub</span></nav>
-
-  <section class="hero photo" style="padding-bottom:70px">
-    <div class="hero-copy">
-      <h1><span class="brand-ic"><i data-lucide="flask-conical"></i></span>STEMHub</h1>
-      <div class="sub">Build • Code • Innovate</div>
-      <p class="lead">Hands-on STEM &amp; Robotics programs for kids from Grades 1 – 9.</p>
-      <div class="actions">
-        <a href="#programs" class="btn btn-primary">Explore Programs <i data-lucide="arrow-right"></i></a>
-        <a href="contact.html" class="btn btn-ghost">Book a Free Demo</a>
+<main>
+  <section class="p-hero curve" style="--lead:calc(320 * var(--u));--h:246;--fade:61%">
+    <div class="p-photo" style="--pw:53%;--pos:50% 85%"><img src="assets/img/inner/stemhub.webp" alt="Schoolboy building a robot car"></div>
+    <div class="p-panel"></div>
+    <div class="w">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="teklms.html">Education</a> / <span aria-current="page">STEMHub</span></nav>
+      <div class="p-copy">
+        <h1><svg viewBox="0 0 48 40" fill="currentColor" aria-hidden="true"><path d="M24 2 1 13l23 11 23-11z"/><path d="M10 21v9c4 4 9 6 14 6s10-2 14-6v-9l-14 7z"/><path d="M42 16h3v13h-3zM40 30h7l-1 6h-5z"/></svg>STEMHub</h1>
+        <div class="sub">Build • Code • Innovate</div>
+        <p class="lead">Hands-on STEM &amp; Robotics programs for kids from Grades 1 – 9.</p>
+        <div class="acts"><a href="#programs" class="h-btn">Explore Programs <i data-lucide="arrow-right"></i></a><a href="contact.html" class="h-btn ghost">Book a Free Demo</a></div>
       </div>
     </div>
-    <div class="hero-art"></div>
-    <div class="hero-photo" style="--pos:center 30%"><img src="assets/img/hero-stemhub.webp" alt="Student building a robot car at STEMHub"></div>
-    <div class="glass float d2" style="right:24px;top:26px"><span class="ic"><i data-lucide="cpu"></i></span><div>Robotics Lab<small>Build real bots</small></div></div>
   </section>
 
-  <div class="strip reveal" style="grid-template-columns:repeat(5,1fr)">
+  <div class="w"><div class="bar icons five reveal" style="grid-template-columns:repeat(5,1fr)">
     <div><i data-lucide="bot"></i>Robotics</div>
     <div><i data-lucide="code-xml"></i>Coding</div>
     <div><i data-lucide="brain-circuit"></i>AI &amp; IoT</div>
-    <div><i data-lucide="plane"></i>Drones</div>
-    <div><i data-lucide="glasses"></i>AR / VR</div>
-  </div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="6" height="6" rx="1.500"/><path d="m9.500 9.500-3-3m8 3 3-3m-8 8-3 3m8-3 3 3"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/></svg>Drones</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 7h13A2.500 2.500 0 0 1 21 9.500v6a2.500 2.500 0 0 1-2.500 2.500h-2.600a2 2 0 0 1-1.600-.8l-1.100-1.500a1.500 1.500 0 0 0-2.400 0l-1.100 1.500a2 2 0 0 1-1.600.8H5.500A2.500 2.500 0 0 1 3 15.500v-6A2.500 2.500 0 0 1 5.500 7z"/><path d="M3 11H1.500v3H3m18-3h1.500v3H21M8 11h.01M16 11h.01"/></svg>AR / VR</div>
+  </div></div>
 
-  <section id="programs">
-    <div class="sec-head reveal"><h2 class="sec-title">Programs by Grade</h2><a href="contact.html" class="sec-link">View All Programs <i data-lucide="arrow-right"></i></a></div>
-    <div class="grid g3" data-stagger>
-      <div class="card prog"><span class="pill">Grades 1 – 3</span><h3>STEM Discovery</h3><ul><li>Basic Coding</li><li>Creative Projects</li><li>Logic Games</li></ul></div>
-      <div class="card prog"><span class="pill">Grades 4 – 6</span><h3>Young Innovators</h3><ul><li>Robotics &amp; Electronics</li><li>IoT Projects</li><li>Scratch &amp; Python</li></ul></div>
-      <div class="card prog"><span class="pill">Grades 7 – 9</span><h3>Future Builders</h3><ul><li>AI &amp; Advanced Robotics</li><li>Drones, AR/VR, Innovation</li><li>Competition Prep</li></ul></div>
+  <section class="w sec tight" id="programs">
+    <div class="t-row reveal"><h2 class="t">Programs by Grade</h2><a href="contact.html">View All Programs <i data-lucide="arrow-right"></i></a></div>
+    <div class="gr c3" data-stagger>
+      <div class="box prg lift"><span class="grade">Grades 1 – 3</span><h3>STEM Discovery</h3><ul><li>Basic Coding</li><li>Creative Projects</li></ul></div>
+      <div class="box prg lift"><span class="grade">Grades 4 – 6</span><h3>Young Innovators</h3><ul><li>Robotics &amp; Electronics</li><li>IoT Projects</li></ul></div>
+      <div class="box prg lift"><span class="grade">Grades 7 – 9</span><h3>Future Builders</h3><ul><li>AI &amp; Advanced Robotics</li><li>Drones, AR/VR, Innovation</li></ul></div>
     </div>
   </section>
 
-  <section style="padding-top:0">
-    <div class="feat-bar reveal">
-      <div><i data-lucide="hand"></i><div><b>Hands-on Learning</b><span>Build real projects</span></div></div>
+  <section class="w sec tight">
+    <div class="bar feats reveal" style="grid-template-columns:repeat(3,1fr)">
+      <div><i data-lucide="wrench"></i><div><b>Hands-on Learning</b><span>Build real projects</span></div></div>
       <div><i data-lucide="badge-check"></i><div><b>STEM Certified</b><span>Recognized curriculum</span></div></div>
-      <div><i data-lucide="lightbulb"></i><div><b>Innovation Mindset</b><span>Solve real-world problems</span></div></div>
+      <div><i data-lucide="shield-check"></i><div><b>Innovation Mindset</b><span>Solve real-world problems</span></div></div>
     </div>
   </section>
 
-  <section>
-    <div class="split">
-      <div class="reveal">
-        <h2 class="sec-title">Learning by Building</h2>
-        <p>Kids don't just watch — they build robots, write code, fly drones and create IoT projects in our fully equipped lab.</p>
-        <ul class="checks">
-          <li><i data-lucide="bot"></i>Build robots</li>
-          <li><i data-lucide="code-xml"></i>Learn coding</li>
-          <li><i data-lucide="brain-circuit"></i>Explore AI &amp; IoT</li>
-          <li><i data-lucide="glasses"></i>Experience AR / VR</li>
-        </ul>
-        <a href="contact.html" class="btn btn-primary">Join STEMHub Today <i data-lucide="arrow-right"></i></a>
-      </div>
-      <a href="contact.html" class="banner-img reveal-zoom" style="--d:.15s"><img src="assets/img/stemhub-banner.webp" alt="Tekzow STEMHub — hands-on STEM learning for Grades 1–9" loading="lazy"></a>
+  <section class="w sec duo">
+    <div class="reveal">
+      <h2 class="t">Learning by Building</h2>
+      <p>Kids don't just watch — they build robots, write code, fly drones and create IoT projects in our fully equipped lab.</p>
+      <ul><li><i data-lucide="bot"></i>Build robots</li><li><i data-lucide="code-xml"></i>Learn coding</li><li><i data-lucide="brain-circuit"></i>Explore AI &amp; IoT</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 7h13A2.500 2.500 0 0 1 21 9.500v6a2.500 2.500 0 0 1-2.500 2.500h-2.600a2 2 0 0 1-1.600-.8l-1.100-1.500a1.500 1.500 0 0 0-2.400 0l-1.100 1.500a2 2 0 0 1-1.600.8H5.500A2.500 2.500 0 0 1 3 15.500v-6A2.500 2.500 0 0 1 5.500 7z"/><path d="M3 11H1.500v3H3m18-3h1.500v3H21M8 11h.01M16 11h.01"/></svg>Experience AR / VR</li></ul>
+      <a href="contact.html" class="h-btn">Join STEMHub Today <i data-lucide="arrow-right"></i></a>
     </div>
+    <a href="contact.html" class="shot reveal-zoom" style="--d:.12s"><img src="assets/img/stemhub-banner.webp" alt="Tekzow STEMHub, hands-on STEM learning for Grades 1 to 9" loading="lazy"></a>
   </section>
 
-  <section>
-    <div class="cta-band reveal-zoom">
-      <div><h2>Spark your child's curiosity.</h2><p>Book a free demo class at our Bengaluru centre or online.</p></div>
-      <a href="contact.html" class="btn btn-white">Book a Free Demo <i data-lucide="arrow-right"></i></a>
-    </div>
+  <section class="w sec">
+    <div class="band reveal-zoom"><div><h2>Spark your child's curiosity.</h2><p>Book a free demo class at our Bengaluru centre or online.</p></div><a href="contact.html" class="h-btn white">Book a Free Demo <i data-lucide="arrow-right"></i></a></div>
   </section>
 </main>
 

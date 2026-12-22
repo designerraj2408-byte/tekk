@@ -9,53 +9,47 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/inner.css?v=1">
 </head>
 <body data-page="contact">
 
-<main class="container">
-  <nav class="crumbs"><a href="index.html">Home</a> / <span>Contact</span></nav>
-
-  <section class="hero">
-    <div class="hero-copy">
-      <h1>Get in Touch</h1>
-      <p class="lead">Have a project in mind? Let's build it together. We'd love to hear from you.</p>
-    </div>
-    <div class="hero-art">
-      <div class="art-wrap" style="position:relative;width:100%;display:grid;place-items:center">
-        <img class="hero-cut float" src="assets/img/hero-contact.webp" alt="Phone, chat bubble and email icons">
+<main>
+  <section class="p-hero soft" style="--h:178;--lead:calc(345 * var(--u))">
+    <div class="p-art bob" style="--ax:8%;--ah:88%;--ay:4%"><img src="assets/img/inner/contact.webp" alt="Chat, email and phone icons"></div>
+    <div class="p-panel"></div>
+    <div class="w">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Contact</span></nav>
+      <div class="p-copy">
+        <h1>Get in Touch</h1>
+        <p class="lead">Have a project in mind? Let's build it together. We'd love to hear from you.</p>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="contact-wrap">
-      <div class="card reveal">
-        <div class="info-list">
-          <div class="info-item"><div class="ic-box"><i data-lucide="map-pin"></i></div><div><b>Our Office</b><span>Bengaluru, Karnataka, India</span></div></div>
-          <div class="info-item"><div class="ic-box"><i data-lucide="phone"></i></div><div><b>Phone</b><span><a href="tel:+919876543210">+91 98765 43210</a></span></div></div>
-          <div class="info-item"><div class="ic-box"><i data-lucide="mail"></i></div><div><b>Email</b><span><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></span></div></div>
-          <div class="info-item"><div class="ic-box"><i data-lucide="clock"></i></div><div><b>Working Hours</b><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></div>
-          <div><b>Follow Us</b><div class="socials" data-social></div></div>
-        </div>
-      </div>
-
-      <form class="card form reveal" style="--d:.12s" data-validate novalidate data-success="Message sent! Our team will reach out within 24 hours.">
-        <h3>Send a Message</h3>
-        <div class="field"><input type="text" placeholder="Your Name *" required></div>
-        <div class="field"><input type="email" placeholder="Your Email *" required></div>
-        <div class="field"><input type="tel" placeholder="Phone Number"></div>
+  <section class="w sec tight reach">
+    <div class="reveal">
+      <div class="row"><i data-lucide="map-pin"></i><div><b>Our Office</b><span>Bengaluru, Karnataka, India</span></div></div>
+      <div class="row"><i data-lucide="phone"></i><div><b>Phone</b><span><a href="tel:+919876543210">+91 98765 43210</a></span></div></div>
+      <div class="row"><i data-lucide="mail"></i><div><b>Email</b><span><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></span></div></div>
+      <div class="row"><i data-lucide="clock"></i><div><b>Working Hours</b><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></div>
+      <div class="follow"><b>Follow Us</b><div class="socials" data-social></div></div>
+    </div>
+    <form class="box msg reveal" style="--d:.12s" data-validate novalidate data-success="Message sent! Our team will reach out within 24 hours.">
+        <h2>Send a Message</h2>
+        <div class="field"><input type="text" placeholder="Your Name *" aria-label="Your Name" required></div>
+        <div class="field"><input type="email" placeholder="Your Email *" aria-label="Your Email" required></div>
+        <div class="field"><input type="tel" placeholder="Phone Number" aria-label="Phone Number"></div>
         <div class="field">
-          <select>
+          <select aria-label="Service interested in">
             <option value="">Service Interested In</option>
             <option>Web Development</option><option>Custom Applications</option><option>Digital Marketing &amp; SEO</option>
             <option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>B2B Solutions</option>
             <option>TekLMS Courses</option><option>STEMHub Programs</option>
           </select>
         </div>
-        <div class="field"><textarea placeholder="Project Details / Message *" required></textarea></div>
-        <button class="btn btn-primary" type="submit">Send Message <i data-lucide="arrow-right"></i></button>
+        <div class="field"><textarea placeholder="Project Details / Message *" aria-label="Project Details / Message" required></textarea></div>
+        <button class="h-btn" type="submit">Send Message <i data-lucide="arrow-right"></i></button>
       </form>
-    </div>
   </section>
 </main>
 

@@ -9,25 +9,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/inner.css?v=1">
 </head>
 <body data-page="resources">
 
-<main class="container">
-  <nav class="crumbs"><a href="index.html">Home</a> / <span>Resources</span></nav>
-
-  <section class="hero">
-    <div class="hero-copy">
-      <h1>Resources &amp; Insights</h1>
-      <p class="lead">Tips, guides and updates on technology, marketing, learning and innovation.</p>
-    </div>
-    <div class="hero-art">
-      <div class="art-wrap" style="position:relative;width:100%;display:grid;place-items:center">
-        <img class="hero-cut float" src="assets/img/hero-blog.webp" alt="Laptop showing blog articles with growth chart and books">
+<main>
+  <section class="p-hero soft" style="--h:182;--lead:calc(350 * var(--u))">
+    <div class="p-orb" style="width:calc(190 * var(--u));height:calc(190 * var(--u));right:calc(58 * var(--u));top:calc(40 * var(--u))"></div><div class="p-art bob" style="--ax:12%;--ah:90%;--ay:2%"><img src="assets/img/inner/blog.webp" alt="Laptop showing articles"></div>
+    <div class="p-panel"></div>
+    <div class="w">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Resources</span></nav>
+      <div class="p-copy">
+        <h1>Resources &amp; Insights</h1>
+        <p class="lead">Tips, guides and updates on technology, marketing, learning and innovation.</p>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="w sec tight">
     <div class="tabs reveal" data-filter-group="#posts">
       <button class="tab active" data-filter="all">All</button>
       <button class="tab" data-filter="web">Web Development</button>
@@ -36,23 +35,20 @@
       <button class="tab" data-filter="learning">Learning</button>
       <button class="tab" data-filter="company">Company</button>
     </div>
-    <div class="grid g3" id="posts" data-stagger>
-      <article class="card post" data-cat="web"><div class="thumb t1"><span class="cat">Web Development</span><img src="assets/img/blog-web-trends.webp" alt="Responsive website on laptop, phone and tablet" loading="lazy"></div><div class="body"><h3>Top Web Development Trends in 2026</h3><p>Explore the latest web technologies and how they can grow your business.</p><div class="date"><span>Dec 10, 2026</span><span>•</span><span>5 min read</span></div></div></article>
-      <article class="card post" data-cat="marketing"><div class="thumb t2"><span class="cat">Digital Marketing</span><img src="assets/img/blog-marketing-smes.webp" alt="Digital marketing strategies for SMEs" loading="lazy"></div><div class="body"><h3>10 Proven Digital Marketing Strategies for SMEs</h3><p>Practical strategies to get more leads and sales online.</p><div class="date"><span>Dec 5, 2026</span><span>•</span><span>6 min read</span></div></div></article>
-      <article class="card post" data-cat="learning"><div class="thumb t3"><span class="cat">Learning</span><img src="assets/img/blog-it-course.webp" alt="Student choosing an IT course" loading="lazy"></div><div class="body"><h3>How to Choose the Right IT Course for Your Career</h3><p>A simple guide to pick the best course based on your goals.</p><div class="date"><span>Nov 29, 2026</span><span>•</span><span>4 min read</span></div></div></article>
-      <article class="card post hide extra" data-cat="marketing"><div class="thumb t1"><span class="cat">Digital Marketing</span><i data-lucide="search"></i><img src="assets/img/blog-seo-guide.webp" alt="The complete SEO guide for businesses" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>The Complete SEO Guide for Businesses in 2026</h3><p>Rank higher on Google, get more organic traffic and generate quality leads.</p><div class="date"><span>Nov 26, 2026</span><span>•</span><span>8 min read</span></div></div></article>
-      <article class="card post hide extra" data-cat="tech"><div class="thumb t2"><span class="cat">Technology</span><img class="contain" src="assets/img/blog-ai-automation.webp" alt="" loading="lazy"><img src="assets/img/blog-ai-guide.webp" alt="AI automation for small businesses" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>AI Automation: Where Small Businesses Should Start</h3><p>Quick wins with AI that save hours every week.</p><div class="date"><span>Nov 20, 2026</span><span>•</span><span>5 min read</span></div></div></article>
-      <article class="card post hide extra" data-cat="company"><div class="thumb t1"><span class="cat">Company</span><i data-lucide="party-popper"></i><img src="assets/img/blog-250-projects.webp" alt="Tekzow celebrating 250+ projects delivered" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Tekzow Crosses 250 Projects Delivered</h3><p>A look back at the milestones and the team behind them.</p><div class="date"><span>Nov 12, 2026</span><span>•</span><span>3 min read</span></div></div></article>
-      <article class="card post hide extra" data-cat="web"><div class="thumb t3"><span class="cat">Web Development</span><i data-lucide="gauge"></i><img src="assets/img/blog-website-speed.webp" alt="Slow vs fast website speed comparison" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Website Speed: Why Every Second Costs You Sales</h3><p>Simple performance fixes with a big impact on conversions.</p><div class="date"><span>Nov 3, 2026</span><span>•</span><span>6 min read</span></div></div></article>
+    <div class="gr c3" id="posts" data-stagger>
+      <article class="box post lift" data-cat="web"><div class="thumb t1"><span class="cat">Web Development</span><img src="assets/img/inner/thumb-web.webp" alt="Laptop with code beside a plant" loading="lazy"></div><div class="body"><h3>Top Web Development Trends in 2026</h3><p>Explore the latest web technologies and how they can grow your business.</p><div class="date"><span>Dec 10, 2026</span><span>•</span><span>5 min read</span></div></div></article>
+      <article class="box post lift" data-cat="marketing"><div class="thumb t2"><span class="cat">Digital Marketing</span><img src="assets/img/inner/thumb-marketing.webp" alt="Rising bar chart" loading="lazy"></div><div class="body"><h3>10 Proven Digital Marketing Strategies for SMEs</h3><p>Practical strategies to get more leads and sales online.</p><div class="date"><span>Dec 5, 2026</span><span>•</span><span>6 min read</span></div></div></article>
+      <article class="box post lift" data-cat="learning"><div class="thumb t3"><span class="cat">Learning</span><img src="assets/img/inner/thumb-course.webp" alt="Graduation cap on a stack of books" loading="lazy"></div><div class="body"><h3>How to Choose the Right IT Course for Your Career</h3><p>A simple guide to pick the best course based on your goals.</p><div class="date"><span>Nov 29, 2026</span><span>•</span><span>4 min read</span></div></div></article>
+      <article class="box post lift hide extra" data-cat="marketing"><div class="thumb t1"><span class="cat">Digital Marketing</span><i data-lucide="search"></i><img src="assets/img/blog-seo-guide.webp" alt="The complete SEO guide for businesses" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>The Complete SEO Guide for Businesses in 2026</h3><p>Rank higher on Google, get more organic traffic and generate quality leads.</p><div class="date"><span>Nov 26, 2026</span><span>•</span><span>8 min read</span></div></div></article>
+      <article class="box post lift hide extra" data-cat="tech"><div class="thumb t2"><span class="cat">Technology</span><img class="contain" src="assets/img/blog-ai-automation.webp" alt="" loading="lazy"><img src="assets/img/blog-ai-guide.webp" alt="AI automation for small businesses" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>AI Automation: Where Small Businesses Should Start</h3><p>Quick wins with AI that save hours every week.</p><div class="date"><span>Nov 20, 2026</span><span>•</span><span>5 min read</span></div></div></article>
+      <article class="box post lift hide extra" data-cat="company"><div class="thumb t1"><span class="cat">Company</span><i data-lucide="party-popper"></i><img src="assets/img/blog-250-projects.webp" alt="Tekzow celebrating 250+ projects delivered" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Tekzow Crosses 250 Projects Delivered</h3><p>A look back at the milestones and the team behind them.</p><div class="date"><span>Nov 12, 2026</span><span>•</span><span>3 min read</span></div></div></article>
+      <article class="box post lift hide extra" data-cat="web"><div class="thumb t3"><span class="cat">Web Development</span><i data-lucide="gauge"></i><img src="assets/img/blog-website-speed.webp" alt="Slow vs fast website speed comparison" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Website Speed: Why Every Second Costs You Sales</h3><p>Simple performance fixes with a big impact on conversions.</p><div class="date"><span>Nov 3, 2026</span><span>•</span><span>6 min read</span></div></div></article>
     </div>
-    <div style="text-align:center;margin-top:28px"><button class="btn btn-outline" data-more=".post.extra">View More Articles <i data-lucide="arrow-right"></i></button></div>
+    <div class="more"><button class="h-btn line" data-more=".post.extra">View More Articles <i data-lucide="arrow-right"></i></button></div>
   </section>
 
-  <section>
-    <div class="cta-band reveal-zoom">
-      <div><h2>Get insights in your inbox.</h2><p>One useful email a month. No spam.</p></div>
-      <a href="contact.html" class="btn btn-white">Subscribe <i data-lucide="arrow-right"></i></a>
-    </div>
+  <section class="w sec">
+    <div class="band reveal-zoom"><div><h2>Get insights in your inbox.</h2><p>One useful email a month. No spam.</p></div><a href="contact.html" class="h-btn white">Subscribe <i data-lucide="arrow-right"></i></a></div>
   </section>
 </main>
 
