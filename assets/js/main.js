@@ -44,7 +44,7 @@
   header.className = "site-header";
   header.innerHTML = `
     <div class="container nav">
-      <a href="index.html" class="logo" aria-label="Tekzow home"><img src="assets/img/logo.png" alt="Tekzow"></a>
+      <a href="index.html" class="logo" aria-label="Tekzow home"><img src="assets/img/logo-color.png" alt="Tekzow"></a>
       <ul class="menu" id="menu">
         ${NAV.map((n) => `
           <li>
@@ -64,24 +64,23 @@
   /* ---------- Footer ---------- */
   const footer = document.createElement("footer");
   footer.className = "site-footer";
+  const col = (title, links) => `<div><h5>${title}</h5><ul>${links.map(([l, h]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>`;
   footer.innerHTML = `
     <div class="container foot">
       <div>
-        <a href="index.html" class="logo-chip"><img src="assets/img/logo.png" alt="Tekzow"></a>
-        <p>A Bengaluru-based technology company building digital solutions, products and skills for a better tomorrow.</p>
+        <a href="index.html" class="foot-logo" aria-label="Tekzow home"><img src="assets/img/logo-white.png" alt="Tekzow"></a>
+        <p>Technology and digital solutions company based in Bengaluru.</p>
         <div class="socials">${socialHTML()}</div>
       </div>
-      <div><h5>Company</h5><ul>
-        <li><a href="about.html">About Us</a></li><li><a href="careers.html">Careers</a></li>
-        <li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><h5>Services</h5><ul>
-        <li><a href="services.html#web">Web Development</a></li><li><a href="services.html#apps">Custom Applications</a></li>
-        <li><a href="services.html#marketing">Digital Marketing</a></li><li><a href="services.html#ai">AI & Automation</a></li></ul></div>
-      <div><h5>Get in Touch</h5><ul>
-        <li><a href="tel:+919876543210">${PHONE}</a></li><li><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></li>
-        <li>Bengaluru, Karnataka, India</li><li>Mon – Sat, 10:00 AM – 7:00 PM</li></ul></div>
-    </div>
-    <div class="container foot-bottom"><span>© ${new Date().getFullYear()} Tekzow. All rights reserved.</span><span>Privacy Policy · Terms of Service</span></div>`;
+      ${col("Quick Links", [["Home", "index.html"], ["About Us", "about.html"], ["Career", "careers.html"], ["Blog", "blog.html"], ["Contact", "contact.html"]])}
+      ${col("Services", [["Web Development", "services.html#web"], ["Application Development", "services.html#apps"], ["Digital Marketing & SEO", "services.html#marketing"], ["AI & Automation", "services.html#ai"]])}
+      ${col("Solutions", [["Corporate Solutions", "b2b-solutions.html"], ["E-commerce Solutions", "services.html#ecommerce"], ["Business Automation", "services.html#automation"], ["Lead Generation", "services.html#marketing"]])}
+      ${col("Education", [["TekLMS", "teklms.html"], ["STEMHub", "stemhub.html"], ["Courses", "teklms.html#courses"], ["Enroll Now", "contact.html"]])}
+      <div class="foot-touch"><h5>Get in Touch</h5><ul>
+        <li><i data-lucide="map-pin"></i>Bengaluru, Karnataka, India</li>
+        <li><i data-lucide="mail"></i><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></li>
+        <li><i data-lucide="phone"></i><a href="tel:${PHONE.replace(/\s/g, "")}">${PHONE}</a></li></ul></div>
+    </div>`;
   document.body.append(footer);
 
   const top = document.createElement("button");
@@ -191,6 +190,29 @@
       btn.style.display = "none";
     });
   });
+
+  /* ---------- Testimonials: scroll when cards overflow, otherwise rotate them ---------- */
+  const track = document.querySelector("#testimonials");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (track) document.querySelectorAll("[data-t]").forEach((btn) => btn.addEventListener("click", () => {
+    const dir = +btn.dataset.t, max = track.scrollWidth - track.clientWidth;
+    if (max > 5) {
+      const step = track.children[1].offsetLeft - track.children[0].offsetLeft;
+      let to = track.scrollLeft + dir * step;
+      if (dir > 0 && track.scrollLeft >= max - 5) to = 0;
+      if (dir < 0 && track.scrollLeft <= 5) to = max;
+      track.scrollTo({ left: to, behavior: calm ? "auto" : "smooth" });
+      return;
+    }
+    const cards = [...track.children], before = new Map(cards.map((c) => [c, c.offsetLeft]));
+    if (dir > 0) track.append(cards[0]); else track.prepend(cards[cards.length - 1]);
+    if (calm) return;
+    const moved = dir > 0 ? cards[0] : cards[cards.length - 1];
+    cards.forEach((c) => c.animate(
+      c === moved ? [{ opacity: 0, transform: `translateX(${dir * 40}px)` }, { opacity: 1, transform: "none" }]
+        : [{ transform: `translateX(${before.get(c) - c.offsetLeft}px)` }, { transform: "none" }],
+      { duration: 450, easing: "cubic-bezier(.22,.9,.3,1)" }));
+  }));
 
   /* ---------- Forms ---------- */
   document.querySelectorAll("form[data-validate]").forEach((form) => {

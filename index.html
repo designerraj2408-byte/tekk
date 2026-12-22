@@ -8,105 +8,125 @@
   <link rel="icon" href="assets/img/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/home.css?v=3">
 </head>
 <body data-page="home">
 
-<main class="container">
+<main class="h">
   <!-- HERO -->
-  <section class="hero home" style="padding-bottom:70px">
-    <div class="hero-copy">
-      <span class="tag"><i></i>Bengaluru Based Technology Company</span>
-      <h1>Digital Solutions<br><span class="accent">for Modern Businesses</span></h1>
-      <p class="lead">Web Development, Digital Marketing, Custom Applications and AI-Powered Solutions to build, grow and automate your business.</p>
-      <div class="actions">
-        <a href="contact.html" class="btn btn-primary">Start a Project <i data-lucide="arrow-right"></i></a>
-        <a href="services.html" class="btn btn-ghost"><i data-lucide="circle-play"></i> Our Services</a>
+  <section class="h-hero">
+    <div class="h-wrap">
+      <span class="h-tag"><i data-lucide="map-pin"></i>Bengaluru Based Technology Company</span>
+      <h1 style="--d:.08s">Digital Solutions<br><span>for Modern Businesses</span></h1>
+      <p class="lead" style="--d:.16s">Web Development, Digital Marketing, Custom Applications and AI-Powered Solutions to build, grow and automate your business.</p>
+      <div class="h-cta" style="--d:.24s">
+        <a href="contact.html" class="h-btn cyan">Start a Project <i data-lucide="arrow-right"></i></a>
+        <a href="services.html" class="h-btn ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="m9.500 7 8 5-8 5z" fill="#001b48"/></svg>Our Services</a>
+      </div>
+      <div class="h-stats" style="--d:.32s">
+        <div><i data-lucide="square-code"></i><div><b data-count="250" data-suffix="+">250+</b><span>Projects Delivered</span></div></div>
+        <div><i data-lucide="users"></i><div><b data-count="100" data-suffix="+">100+</b><span>Happy Clients</span></div></div>
+        <div><i data-lucide="trophy"></i><div><b data-count="6" data-suffix="+">6+</b><span>Years of Experience</span></div></div>
+        <div><i data-lucide="rocket"></i><div><b data-count="98" data-suffix="%">98%</b><span>Client Satisfaction</span></div></div>
       </div>
     </div>
-    <div class="hero-art">
-      <div class="art-wrap" style="position:relative;width:100%;display:grid;place-items:center">
-        <img class="hero-cut float" src="assets/img/hero-home.webp" alt="Laptop with code, growth chart, security shield and settings icons">
+    <img class="h-hero-bg" src="assets/img/home/hero-laptop.webp" width="1717" height="916" alt="Laptop surrounded by Tekzow services: digital marketing, web development, custom applications, AI automation and business growth">
+  </section>
+
+  <!-- SERVICES -->
+  <section class="h-wrap h-services">
+    <div class="h-head reveal">
+      <div><div class="eyebrow">Our Services</div><h2 class="h2">End-to-End Digital Solutions</h2></div>
+      <a href="services.html" class="pill-btn">Explore All Services <i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="h-cards" data-stagger>
+      <a href="services.html#web" class="h-card lift"><img src="assets/img/home/icon-laptop.webp" alt=""><h3>Web Development</h3><p>Modern, fast and scalable websites that get results.</p><span class="go"><i data-lucide="arrow-right"></i></span></a>
+      <a href="services.html#apps" class="h-card lift"><img src="assets/img/home/icon-code.webp" alt=""><h3>Custom Application Development</h3><p>Web &amp; mobile applications tailored to your business needs.</p><span class="go"><i data-lucide="arrow-right"></i></span></a>
+      <a href="services.html#marketing" class="h-card lift"><img src="assets/img/home/icon-megaphone.webp" alt=""><h3>Digital Marketing &amp; SEO</h3><p>Grow your brand, generate leads and increase online visibility.</p><span class="go"><i data-lucide="arrow-right"></i></span></a>
+      <a href="services.html#ai" class="h-card lift"><img src="assets/img/home/icon-ai.webp" alt=""><h3>AI &amp; Automation</h3><p>Smart, automated solutions to improve productivity and reduce manual work.</p><span class="go"><i data-lucide="arrow-right"></i></span></a>
+    </div>
+  </section>
+
+  <!-- ABOUT + WHY -->
+  <section class="h-wrap h-about">
+    <div class="reveal">
+      <div class="eyebrow">About Tekzow</div>
+      <h2 class="h2">A Technology Partner for Your Business Growth</h2>
+      <p>We help businesses build a strong digital presence, streamline operations and scale with modern, reliable and cost-effective technology.</p>
+      <a href="about.html" class="h-btn">Know More About Us <i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="h-photo reveal-zoom"><img src="assets/img/home/headquarters.webp" alt="Tekzow headquarters building" loading="lazy"></div>
+    <div>
+      <h2 class="eyebrow reveal" style="letter-spacing:0;color:var(--royal);font-weight:700">Why Choose Tekzow?</h2>
+      <div class="why-grid" data-stagger>
+          <div class="lift"><img src="assets/img/home/icon-lightning.webp" alt=""><span>Solution-Driven<br>Approach</span></div>
+          <div class="lift"><img src="assets/img/home/icon-team.webp" alt=""><span>Skilled &amp; Experienced<br>Team</span></div>
+          <div class="lift"><img src="assets/img/home/icon-layers.webp" alt=""><span>Scalable &amp; Flexible<br>Solutions</span></div>
+          <div class="lift"><img src="assets/img/home/icon-headset.webp" alt=""><span>Reliable Support<br>&amp; Maintenance</span></div>
       </div>
     </div>
   </section>
 
-  <!-- STATS -->
-  <div class="stats overlap reveal">
-    <div class="stat"><i data-lucide="monitor"></i><div><b data-count="250" data-suffix="+">250+</b><span>Projects Delivered</span></div></div>
-    <div class="stat"><i data-lucide="users"></i><div><b data-count="100" data-suffix="+">100+</b><span>Happy Clients</span></div></div>
-    <div class="stat"><i data-lucide="trophy"></i><div><b data-count="6" data-suffix="+">6+</b><span>Years of Experience</span></div></div>
-    <div class="stat"><i data-lucide="handshake"></i><div><b data-count="98" data-suffix="%">98%</b><span>Client Satisfaction</span></div></div>
-  </div>
+  <!-- SOLUTIONS -->
+  <section class="h-wrap h-solutions reveal">
+      <h2 class="h2">Solutions for Different Business Needs</h2>
+      <a href="b2b-solutions.html"><img src="assets/img/home/icon-building.webp" alt=""><span>Corporate Websites</span></a>
+      <a href="services.html#ecommerce"><img src="assets/img/home/icon-cart.webp" alt=""><span>E-commerce<br>Solutions</span></a>
+      <a href="services.html#automation"><img src="assets/img/home/icon-gear.webp" alt=""><span>Business<br>Automation</span></a>
+      <a href="services.html#marketing"><img src="assets/img/home/icon-growth.webp" alt=""><span>Lead Generation<br>&amp; Growth</span></a>
+  </section>
 
-  <!-- CORE SERVICES -->
-  <section>
-    <div class="sec-head reveal"><h2 class="sec-title">Our Core Services</h2><a href="services.html" class="sec-link">View All Services <i data-lucide="arrow-right"></i></a></div>
-    <div class="grid g4" data-stagger>
-      <a href="services.html#web" class="card svc-mini"><div class="ic-box"><i data-lucide="monitor"></i></div><h3>Web Development</h3><span class="arrow"><i data-lucide="arrow-right"></i></span></a>
-      <a href="services.html#apps" class="card svc-mini"><div class="ic-box"><i data-lucide="code-xml"></i></div><h3>Custom Applications</h3><span class="arrow"><i data-lucide="arrow-right"></i></span></a>
-      <a href="services.html#marketing" class="card svc-mini"><div class="ic-box"><i data-lucide="megaphone"></i></div><h3>Digital Marketing &amp; SEO</h3><span class="arrow"><i data-lucide="arrow-right"></i></span></a>
-      <a href="services.html#ai" class="card svc-mini"><div class="ic-box"><i data-lucide="cpu"></i></div><h3>AI &amp; Automation</h3><span class="arrow"><i data-lucide="arrow-right"></i></span></a>
+  <!-- EDUCATION -->
+  <section class="h-wrap h-edu">
+    <div class="reveal">
+      <div class="eyebrow">Our Education Platforms</div>
+      <h2 class="h2">Build Future-Ready Skills</h2>
+      <p>Practical, industry-focused learning for students, professionals and young innovators.</p>
+    </div>
+    <div class="edu-card edu-lms reveal">
+      <h3><svg viewBox="0 0 48 40" fill="currentColor" aria-hidden="true"><path d="M24 2 1 13l23 11 23-11z"/><path d="M10 21v9c4 4 9 6 14 6s10-2 14-6v-9l-14 7z"/><path d="M42 16h3v13h-3zM40 30h7l-1 6h-5z"/></svg>TekLMS</h3>
+      <p>Professional IT courses with real projects, mentorship and placement support.</p>
+      <a href="teklms.html" class="h-btn white">Explore TekLMS <i data-lucide="arrow-right"></i></a>
+      <img src="assets/img/home/teklms-laptop.webp" alt="" loading="lazy">
+    </div>
+    <div class="edu-card edu-stem reveal" style="--d:.12s">
+      <h3><svg viewBox="0 0 48 40" fill="currentColor" aria-hidden="true"><path d="M24 2 1 13l23 11 23-11z"/><path d="M10 21v9c4 4 9 6 14 6s10-2 14-6v-9l-14 7z"/><path d="M42 16h3v13h-3zM40 30h7l-1 6h-5z"/></svg>STEMHub</h3>
+      <p>Hands-on STEM &amp; Robotics programs for kids <span style="white-space:nowrap">(Grades 1–9)</span> — Coding, Robotics, AI, IoT, Drones and more.</p>
+      <a href="stemhub.html" class="h-btn white">Explore STEMHub <i data-lucide="arrow-right"></i></a>
+      <img src="assets/img/home/robot.webp?v=3" alt="" loading="lazy">
     </div>
   </section>
 
-  <!-- PROMOS -->
-  <section style="padding-top:6px">
-    <div class="grid g2">
-      <div class="promo lms reveal">
-        <h3><i data-lucide="graduation-cap"></i>TekLMS</h3>
-        <p>Professional IT courses with real projects and placement support.</p>
-        <a href="teklms.html" class="btn btn-white btn-sm">Explore TekLMS <i data-lucide="arrow-right"></i></a>
-        <div class="art"><i data-lucide="laptop" class="float"></i></div>
+  <!-- TESTIMONIALS + FORM -->
+  <section class="h-wrap h-bottom">
+    <div class="reveal">
+      <div class="eyebrow">Client Testimonials</div>
+      <div class="t-head"><h2 class="h2">What Our Clients Say</h2>
+        <div class="t-nav"><button type="button" data-t="-1" aria-label="Previous testimonial"><i data-lucide="arrow-left"></i></button><button type="button" data-t="1" aria-label="Next testimonial"><i data-lucide="arrow-right"></i></button></div>
       </div>
-      <div class="promo stem reveal" style="--d:.12s">
-        <h3><i data-lucide="flask-conical"></i>STEMHub</h3>
-        <p>Hands-on STEM &amp; Robotics programs for kids (Grades 1–9).</p>
-        <a href="stemhub.html" class="btn btn-white btn-sm">Explore STEMHub <i data-lucide="arrow-right"></i></a>
-        <div class="art"><i data-lucide="bot" class="float d2"></i></div>
+      <div class="t-track" id="testimonials">
+          <figure class="t-card"><svg viewBox="0 0 36 30" fill="currentColor" aria-hidden="true"><path d="M15 2C6 4 1 10 1 20a7.500 7.500 0 1 0 7-7.500C9 9 11 7 15 6zM34 2c-9 2-14 8-14 18a7.500 7.500 0 1 0 7-7.500C28 9 30 7 34 6z"/></svg><blockquote>“Tekzow built a great website for our business and helped us get consistent leads through digital marketing.”</blockquote><figcaption><img src="assets/img/home/client-arun.webp?v=3" alt=""><span><b>Arun Prakash</b>Business Owner</span></figcaption></figure>
+          <figure class="t-card"><svg viewBox="0 0 36 30" fill="currentColor" aria-hidden="true"><path d="M15 2C6 4 1 10 1 20a7.500 7.500 0 1 0 7-7.500C9 9 11 7 15 6zM34 2c-9 2-14 8-14 18a7.500 7.500 0 1 0 7-7.500C28 9 30 7 34 6z"/></svg><blockquote>“Professional team, clear communication and on-time delivery. Highly recommend for web and application projects.”</blockquote><figcaption><img src="assets/img/home/client-divya.webp?v=3" alt=""><span><b>Divya S</b>Startup Founder</span></figcaption></figure>
+          <figure class="t-card"><svg viewBox="0 0 36 30" fill="currentColor" aria-hidden="true"><path d="M15 2C6 4 1 10 1 20a7.500 7.500 0 1 0 7-7.500C9 9 11 7 15 6zM34 2c-9 2-14 8-14 18a7.500 7.500 0 1 0 7-7.500C28 9 30 7 34 6z"/></svg><blockquote>“Their digital marketing strategy improved our online visibility and customer inquiries within a few months.”</blockquote><figcaption><img src="assets/img/home/client-karthik.webp?v=3" alt=""><span><b>Karthik M</b>Marketing Head</span></figcaption></figure>
       </div>
     </div>
-  </section>
-
-  <!-- GROW BANNER -->
-  <section>
-    <div class="split">
-      <div class="reveal">
-        <h2 class="sec-title">Grow Your Business Online with Tekzow</h2>
-        <p>One partner for everything digital — from your website and marketing to training your team and inspiring the next generation.</p>
-        <ul class="checks">
-          <li><i data-lucide="monitor"></i>Web Development</li>
-          <li><i data-lucide="megaphone"></i>Digital Marketing</li>
-          <li><i data-lucide="graduation-cap"></i>TekLMS — IT Courses + Placement</li>
-          <li><i data-lucide="bot"></i>STEMHub — Robotics, Coding &amp; AI for Kids</li>
-        </ul>
-        <a href="contact.html" class="btn btn-primary">Start Growing <i data-lucide="arrow-right"></i></a>
-      </div>
-      <a href="services.html" class="banner-img reveal-zoom" style="--d:.15s"><img src="assets/img/home-grow-banner.webp" alt="Grow your business online with Tekzow" loading="lazy" onerror="this.src='assets/img/blog-web-trends.webp';this.onerror=null"></a>
-    </div>
-  </section>
-
-  <!-- WHY -->
-  <section>
-    <div class="sec-head reveal"><h2 class="sec-title">Why Businesses Choose Tekzow</h2></div>
-    <div class="grid g3" data-stagger>
-      <div class="card"><div class="ic-box"><i data-lucide="rocket"></i></div><h3>Fast Delivery</h3><p>Agile sprints and clear milestones so you launch sooner, without surprises.</p></div>
-      <div class="card"><div class="ic-box"><i data-lucide="layers"></i></div><h3>End-to-End Team</h3><p>Strategy, design, development and marketing under one roof.</p></div>
-      <div class="card"><div class="ic-box"><i data-lucide="headset"></i></div><h3>Long-Term Support</h3><p>We stay with you after launch with maintenance, upgrades and growth.</p></div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section>
-    <div class="cta-band reveal-zoom">
-      <div><h2>Have a project in mind?</h2><p>Let's turn your idea into a product your customers love.</p></div>
-      <a href="contact.html" class="btn btn-white">Get a Free Quote <i data-lucide="arrow-right"></i></a>
-    </div>
+    <form class="h-form reveal" style="--d:.12s" data-validate novalidate>
+      <div class="wide"><h2>Let’s Build Your Next Project</h2><p>Tell us your requirement and our team will get back to you shortly.</p></div>
+      <div class="field"><input type="text" name="name" autocomplete="name" aria-label="Your name" placeholder="Your Name *" required></div>
+      <div class="field"><input type="email" name="email" autocomplete="email" aria-label="Your email" placeholder="Your Email *" required></div>
+      <div class="field"><input type="tel" name="phone" autocomplete="tel" aria-label="Phone number" placeholder="Phone Number *" required></div>
+      <div class="field"><select name="service" aria-label="Service interested in">
+        <option value="">Service Interested In</option><option>Web Development</option><option>Custom Applications</option><option>Digital Marketing &amp; SEO</option><option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>Business Automation</option><option>TekLMS Courses</option><option>STEMHub Programs</option>
+      </select></div>
+      <div class="field wide"><textarea name="message" aria-label="Project details or message" placeholder="Project Details / Message *" required></textarea></div>
+      <button class="h-btn cyan wide" type="submit">Get a Free Consultation <i data-lucide="arrow-right"></i></button>
+    </form>
   </section>
 </main>
 
 <script src="assets/js/lucide.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=3"></script>
 </body>
 </html>
