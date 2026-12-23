@@ -12,7 +12,7 @@
   const LINKS = {
     linkedin: "https://www.linkedin.com/company/tekzow/",
     instagram: brand === "academy" ? "https://www.instagram.com/tekzowacademy" : "https://www.instagram.com/tekzow_official",
-    facebook: "https://www.facebook.com/share/12BVw9AMDCy/",
+    facebook: brand === "academy" ? "https://www.facebook.com/share/12BVw9AMDCy/" : "https://www.facebook.com/p/Tekzow-61558996324847/",
     x: "https://x.com/Tekzow_official",
   };
   window.TEKZOW = { email: EMAIL, phone: PHONE };
