@@ -282,19 +282,39 @@
   }));
 
   /* ---------- Forms ---------- */
+  // Posts a form to send-mail.php. If the host can't run it, the visitor's
+  // email app opens with the same message, so an enquiry is never lost.
+  window.tekSend = async (form) => {
+    const btn = form.querySelector("[type='submit']");
+    if (btn.disabled) return;
+    const data = new FormData(form);
+    btn.disabled = true;
+    let res = null;
+    try {
+      const r = await fetch("send-mail.php", { method: "POST", body: data, headers: { Accept: "application/json" } });
+      res = await r.json();
+      res.retry = r.status < 500;
+    } catch { res = null; }
+    btn.disabled = false;
+    if (res && res.ok) { form.reset(); tekToast(res.message); return; }
+    if (res && res.retry) { tekToast(res.message); return; }
+    const text = [...data].filter(([k, v]) => v.trim() && k !== "form" && k !== "website")
+      .map(([k, v]) => `${k[0].toUpperCase() + k.slice(1)}: ${v.trim()}`).join("\n");
+    tekToast("We couldn't send this from the website. Your email app is opening: press Send there.");
+    location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Website enquiry")}&body=${encodeURIComponent(text)}`;
+  };
   document.querySelectorAll("form[data-validate]").forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       let ok = true;
       form.querySelectorAll("[required]").forEach((inp) => {
         const f = inp.closest(".field");
-        const bad = !inp.value.trim() || (inp.type === "email" && !/^\S+@\S+\.\S+$/.test(inp.value));
+        const bad = !inp.value.trim() || (inp.type === "email" && !/^\S+@\S+\.\S+$/.test(inp.value)) || (inp.type === "tel" && inp.value.replace(/\D/g, "").length < 10);
         f.classList.toggle("err", bad);
         if (bad) ok = false;
       });
       if (!ok) return;
-      form.reset();
-      tekToast(form.dataset.success || "Thanks! We'll get back to you shortly.");
+      tekSend(form);
     });
     form.addEventListener("input", (e) => e.target.closest(".field")?.classList.remove("err"));
   });

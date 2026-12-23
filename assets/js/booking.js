@@ -1,13 +1,12 @@
 /* Contact page: tabs, message and quote forms.
-   Meetings are booked in the embedded Google Calendar. The site has no server,
-   so the two forms go out from the visitor's own email app. */
+   Meetings are booked in the embedded Google Calendar. The two
+   forms are sent by send-mail.php (see tekSend in main.js). */
 (function () {
   const box = document.querySelector("#booking");
   if (!box) return;
-  const EMAIL = window.TEKZOW.email;
   const valid = (form) => {
     let bad = null;
-    form.querySelectorAll("input, select, textarea").forEach((i) => {
+    form.querySelectorAll(".field input, .field select, .field textarea").forEach((i) => {
       const v = i.value.trim();
       const wrong = (i.required && !v) || (i.type === "email" && v && !/^\S+@\S+\.\S+$/.test(v)) || (i.type === "tel" && v && v.replace(/\D/g, "").length < 10);
       i.closest(".field").classList.toggle("err", !!wrong);
@@ -18,14 +17,10 @@
     if (bad) bad.focus();
     return !bad;
   };
-  const lines = (form) => [...form.querySelectorAll("[name]")].filter((i) => i.value.trim()).map((i) => `${i.name}: ${i.value.trim()}`).join("\n");
-  const mail = (subject, body) => `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
   box.querySelectorAll("form[data-mail]").forEach((f) => (f.onsubmit = (e) => {
     e.preventDefault();
-    if (!valid(f)) return;
-    location.href = mail(f.dataset.mail, `Hello Tekzow team,\n\n${lines(f)}\n`);
-    tekToast("Your email app is opening. Press Send there to reach us.");
+    if (valid(f)) tekSend(f);
   }));
   box.addEventListener("input", (e) => e.target.closest(".field")?.classList.remove("err"));
 
