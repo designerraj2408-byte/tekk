@@ -1,61 +1,102 @@
 /* Tekzow — shared layout + animations */
 (function () {
   const page = document.body.dataset.page || "";
-  const PHONE = "+91 98765 43210";
+  const brand = { academy: 1, stemhub: 1 }[document.body.dataset.page] ? document.body.dataset.page : "";
+  const lite = document.body.classList.contains("lite");
+
+  /* Contact details and links used across the site */
+  const PHONE = "+91 93458 95217";
+  const EMAIL = "contactus@tekzow.com";
+  const ACADEMY = "https://www.tekzowacademy.com/";
+  const STEMHUB = "https://www.tekzowstemhub.com/";
+  const LINKS = {
+    linkedin: "https://www.linkedin.com/company/tekzow/",
+    instagram: brand === "academy" ? "https://www.instagram.com/tekzowacademy" : "https://www.instagram.com/tekzow_official",
+    facebook: "https://www.facebook.com/share/12BVw9AMDCy/",
+    x: "https://x.com/Tekzow_official",
+  };
+  window.TEKZOW = { email: EMAIL, phone: PHONE };
 
   const NAV = [
     { id: "home", label: "Home", href: "index.html" },
     { id: "about", label: "About", href: "about.html" },
     { id: "services", label: "Services", href: "services.html", sub: [
-      ["monitor", "Web Development", "services.html#web"],
-      ["code-xml", "Custom Applications", "services.html#apps"],
-      ["megaphone", "Digital Marketing & SEO", "services.html#marketing"],
-      ["cpu", "AI & Automation", "services.html#ai"],
-      ["shopping-cart", "E-commerce Solutions", "services.html#ecommerce"],
-      ["settings", "Business Automation", "services.html#automation"],
+      ["monitor", "Web Development", "web-development.html"],
+      ["code-xml", "Custom Applications", "custom-application-development.html"],
+      ["megaphone", "Digital Marketing & SEO", "digital-marketing-seo.html"],
+      ["cpu", "AI & Automation", "ai-automation.html"],
+      ["shopping-cart", "E-commerce Solutions", "ecommerce-solutions.html"],
+      ["settings", "Business Automation", "business-automation.html"],
     ] },
     { id: "solutions", label: "Solutions", href: "b2b-solutions.html", sub: [
       ["handshake", "B2B Solutions", "b2b-solutions.html"],
-      ["users", "Team Augmentation", "b2b-solutions.html#team"],
-      ["tag", "White-Label Solutions", "b2b-solutions.html#whitelabel"],
+      ["users", "Team Augmentation", "team-augmentation.html"],
+      ["tag", "White-Label Solutions", "white-label-solutions.html"],
     ] },
-    { id: "education", label: "Education", href: "teklms.html", sub: [
-      ["graduation-cap", "TekLMS", "teklms.html"],
-      ["bot", "STEMHub", "stemhub.html"],
+    { id: "education", label: "Education", href: "education.html", sub: [
+      ["book-open", "Our Education", "education.html"],
+      ["graduation-cap", "Tekzow Academy", "tekzow-academy.html"],
+      ["bot", "Tekzow StemHub", "stemhub.html"],
+      ["external-link", "Academy Website", ACADEMY],
+      ["external-link", "StemHub Website", STEMHUB],
     ] },
     { id: "career", label: "Career", href: "careers.html" },
     { id: "resources", label: "Resources", href: "blog.html", sub: [
       ["newspaper", "Blog & Insights", "blog.html"],
+      ["calendar-check", "Book a Call", "contact.html#book"],
       ["mail", "Contact Us", "contact.html"],
     ] },
   ];
 
+  /* Tekzow Academy and StemHub pages have their own logo and menu */
+  const BRANDS = {
+    academy: { name: "Tekzow Academy", logo: "assets/img/logo-academy.png", href: "tekzow-academy.html", cta: "Enroll Now", nav: [
+      { id: "academy", label: "Home", href: "tekzow-academy.html" },
+      { label: "Courses", href: "#courses", sub: [["graduation-cap", "All Courses", "#courses"], ["external-link", "Academy Website", ACADEMY]] },
+      { label: "Programs", href: "education.html", sub: [["book-open", "Our Education", "education.html"], ["bot", "Tekzow StemHub", "stemhub.html"]] },
+      { label: "About", href: "#about" },
+      { label: "Career", href: "careers.html" },
+      { label: "Tekzow.com", href: "index.html" },
+    ] },
+    stemhub: { name: "Tekzow StemHub", logo: "assets/img/logo-stemhub.png", href: "stemhub.html", cta: "Enquire Now", nav: [
+      { id: "stemhub", label: "Home", href: "stemhub.html" },
+      { label: "Programs", href: "#programs", sub: [["cpu", "STEM Programs", "#programs"], ["external-link", "StemHub Website", STEMHUB]] },
+      { label: "Schools", href: "#schools" },
+      { label: "About", href: "#about" },
+      { label: "Contact", href: "contact.html" },
+      { label: "Tekzow.com", href: "index.html" },
+    ] },
+  };
+  const B = BRANDS[brand] || { name: "Tekzow", logo: "assets/img/logo-color.png", href: "index.html", cta: "Get a Quote", nav: NAV };
+  const ctaHref = brand ? "contact.html#message" : lite ? "contact.html#quote" : "contact.html";
+  const out = (h) => (/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : "");
+
   const SOCIAL = {
     linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12v6.33h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96v5.7h-4z"/></svg>',
     instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
-    youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 22v-8.200h2.800l.5-3.400H14V8.200c0-1 .4-1.800 1.900-1.800h1.500v-3C17 3.300 16 3.200 15 3.200c-2.700 0-4.500 1.700-4.500 4.600v2.600H7.500v3.400h3V22z"/></svg>',
     x: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2.5h3.4l-7.4 8.4 8.7 11.6h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.5h7l4.8 6.4zm-1.2 18h1.9L7.1 4.4H5.1z"/></svg>',
   };
   window.TEKZOW_SOCIAL = SOCIAL;
-  const socialHTML = () => Object.entries(SOCIAL).map(([k, s]) => `<a href="#" aria-label="${k}">${s}</a>`).join("");
+  const socialHTML = () => Object.entries(SOCIAL).map(([k, s]) => `<a href="${LINKS[k]}" target="_blank" rel="noopener" aria-label="Tekzow on ${k === "x" ? "X" : k[0].toUpperCase() + k.slice(1)}">${s}</a>`).join("");
 
   /* ---------- Header ---------- */
   const header = document.createElement("header");
   header.className = "site-header";
   header.innerHTML = `
     <div class="container nav">
-      <a href="index.html" class="logo" aria-label="Tekzow home"><img src="assets/img/logo-color.png" alt="Tekzow"></a>
+      <a href="${B.href}" class="logo" aria-label="${B.name} home"><img src="${B.logo}" alt="${B.name}"></a>
       <ul class="menu" id="menu">
-        ${NAV.map((n) => `
+        ${B.nav.map((n) => `
           <li>
             <a href="${n.href}" class="${n.id === page ? "active" : ""}">${n.label}${n.sub ? '<i data-lucide="chevron-down"></i>' : ""}</a>
-            ${n.sub ? `<ul class="dropdown">${n.sub.map(([ic, l, h]) => `<li><a href="${h}"><i data-lucide="${ic}"></i>${l}</a></li>`).join("")}</ul>` : ""}
+            ${n.sub ? `<ul class="dropdown">${n.sub.map(([ic, l, h]) => `<li><a href="${h}"${out(h)}><i data-lucide="${ic}"></i>${l}</a></li>`).join("")}</ul>` : ""}
           </li>`).join("")}
-        <li class="mobile-cta"><a href="contact.html" class="btn btn-primary">Get a Quote <i data-lucide="arrow-right"></i></a></li>
+        <li class="mobile-cta"><a href="${ctaHref}" class="btn btn-primary">${B.cta} <i data-lucide="arrow-right"></i></a></li>
       </ul>
       <div class="nav-cta">
         <a class="phone" href="tel:${PHONE.replace(/\s/g, "")}"><i data-lucide="phone"></i>${PHONE}</a>
-        <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i data-lucide="arrow-right"></i></a>
+        <a href="${ctaHref}" class="btn btn-primary btn-sm">${B.cta} <i data-lucide="arrow-right"></i></a>
       </div>
       <button class="burger" aria-label="Open menu"><i data-lucide="menu"></i></button>
     </div>`;
@@ -64,7 +105,7 @@
   /* ---------- Footer ---------- */
   const footer = document.createElement("footer");
   footer.className = "site-footer";
-  const col = (title, links) => `<div><h5>${title}</h5><ul>${links.map(([l, h]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>`;
+  const col = (title, links) => `<div><h5>${title}</h5><ul>${links.map(([l, h]) => `<li><a href="${h}"${out(h)}>${l}${out(h) ? ' <i data-lucide="external-link"></i>' : ""}</a></li>`).join("")}</ul></div>`;
   footer.innerHTML = `
     <div class="container foot">
       <div>
@@ -73,14 +114,36 @@
         <div class="socials">${socialHTML()}</div>
       </div>
       ${col("Quick Links", [["Home", "index.html"], ["About Us", "about.html"], ["Career", "careers.html"], ["Blog", "blog.html"], ["Contact", "contact.html"]])}
-      ${col("Services", [["Web Development", "services.html#web"], ["Application Development", "services.html#apps"], ["Digital Marketing & SEO", "services.html#marketing"], ["AI & Automation", "services.html#ai"]])}
-      ${col("Solutions", [["Corporate Solutions", "b2b-solutions.html"], ["E-commerce Solutions", "services.html#ecommerce"], ["Business Automation", "services.html#automation"], ["Lead Generation", "services.html#marketing"]])}
-      ${col("Education", [["TekLMS", "teklms.html"], ["STEMHub", "stemhub.html"], ["Courses", "teklms.html#courses"], ["Enroll Now", "contact.html"]])}
+      ${col("Services", [["Web Development", "web-development.html"], ["Application Development", "custom-application-development.html"], ["Digital Marketing & SEO", "digital-marketing-seo.html"], ["AI & Automation", "ai-automation.html"]])}
+      ${col("Solutions", [["Corporate Solutions", "b2b-solutions.html"], ["E-commerce Solutions", "ecommerce-solutions.html"], ["Business Automation", "business-automation.html"], ["Lead Generation", "digital-marketing-seo.html"]])}
+      ${col("Education", [["Tekzow Academy", "tekzow-academy.html"], ["STEMHub", "stemhub.html"], ["Courses", "tekzow-academy.html#courses"], ["Book a Call", "contact.html#book"]])}
       <div class="foot-touch"><h5>Get in Touch</h5><ul>
         <li><i data-lucide="map-pin"></i>Bengaluru, Karnataka, India</li>
-        <li><i data-lucide="mail"></i><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></li>
+        <li><i data-lucide="mail"></i><a href="mailto:${EMAIL}">${EMAIL}</a></li>
         <li><i data-lucide="phone"></i><a href="tel:${PHONE.replace(/\s/g, "")}">${PHONE}</a></li></ul></div>
     </div>`;
+  if (lite) {
+    const intro = (t) => `<div><a href="index.html" class="foot-logo" aria-label="Tekzow home"><img src="assets/img/logo-color.png" alt="Tekzow"></a><p>${t}</p></div>`;
+    const quick = [["Home", "index.html"], ["About", "about.html"], ["Services", "services.html"], ["Solutions", "b2b-solutions.html"], ["Education", "education.html"]];
+    footer.innerHTML = page === "contact" ? `
+      <div class="container"><div class="foot f4">
+        ${intro("Digital Solutions for Education, Business and Companies.")}
+        ${col("Quick Links", quick)}
+        ${col("Support", [["Book a Meeting", "#book"], ["Send a Message", "#message"], ["Get a Quote", "#quote"], ["Tekzow Academy", ACADEMY], ["Tekzow StemHub", STEMHUB]])}
+        <div><h5>Stay Connected</h5><div class="socials">${socialHTML()}</div></div>
+      </div><div class="copy">© ${new Date().getFullYear()} Tekzow. All Rights Reserved.</div></div>` : `
+      <div class="container foot">
+        ${intro("Digital solutions to build, market and grow your business.")}
+        ${col("Quick Links", quick)}
+        ${col("Our Services", [["Web Development", "web-development.html"], ["Custom Application Development", "custom-application-development.html"], ["Digital Marketing & SEO", "digital-marketing-seo.html"], ["AI & Automation", "ai-automation.html"], ["Book a Call", "contact.html#book"]])}
+        ${col("Resources", [["Blog", "blog.html"], ["Careers", "careers.html"], ["Contact", "contact.html"], ["Tekzow Academy", ACADEMY], ["Tekzow StemHub", STEMHUB]])}
+        <div class="foot-touch"><h5>Get in Touch</h5><ul>
+          <li><i data-lucide="phone"></i><a href="tel:${PHONE.replace(/\s/g, "")}">${PHONE}</a></li>
+          <li><i data-lucide="mail"></i><a href="mailto:${EMAIL}">${EMAIL}</a></li>
+          <li><i data-lucide="globe"></i><a href="https://www.tekzow.com/">www.tekzow.com</a></li></ul>
+          <div class="socials">${socialHTML()}</div></div>
+      </div>`;
+  }
   document.body.append(footer);
 
   const top = document.createElement("button");
@@ -118,6 +181,10 @@
     burger.innerHTML = `<i data-lucide="${open ? "x" : "menu"}"></i>`;
     document.body.style.overflow = open ? "hidden" : "";
     if (window.lucide) lucide.createIcons();
+  });
+  menu.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href*="#"]');
+    if (a && menu.classList.contains("open") && !(a.parentElement.parentElement === menu && a.parentElement.querySelector(".dropdown"))) burger.click();
   });
   menu.querySelectorAll(":scope > li").forEach((li) => {
     const a = li.querySelector(":scope > a");

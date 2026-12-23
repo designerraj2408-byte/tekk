@@ -3,57 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Tekzow | Get in Touch</title>
+  <title>Contact Us and Book a Call | Tekzow</title>
+  <meta name="description" content="Call, email or book a meeting with the Tekzow team in Bengaluru.">
   <link rel="icon" href="assets/img/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=3">
-  <link rel="stylesheet" href="assets/css/inner.css?v=1">
+  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link rel="stylesheet" href="assets/css/inner.css?v=2">
+  <link rel="stylesheet" href="assets/css/pages.css?v=1">
 </head>
-<body data-page="contact">
+<body class="lite" data-page="contact">
 
-<main>
-  <section class="p-hero soft" style="--h:178;--lead:calc(345 * var(--u))">
-    <div class="p-art bob" style="--ax:8%;--ah:88%;--ay:4%"><img src="assets/img/inner/contact.webp" alt="Chat, email and phone icons"></div>
-    <div class="p-panel"></div>
-    <div class="w">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Contact</span></nav>
-      <div class="p-copy">
-        <h1>Get in Touch</h1>
-        <p class="lead">Have a project in mind? Let's build it together. We'd love to hear from you.</p>
+<main class="vp">
+  <section class="v-hero" style="--h:352;--pw:590;--fs:45;--ld:360;--copy:390;--pos:50% 50%">
+    <div class="v-pic"><img src="assets/img/pages/h-contact.webp" alt="Laptop, headset and calendar" fetchpriority="high"></div>
+    <div class="v"><div class="v-copy">
+      
+      <div><span class="pill">Contact Us</span></div>
+      <h1>Let’s Build <br>Something Great <br><em>Together</em></h1>
+      <p class="ld">Have a project in mind? Reach out to our team or schedule a meeting at your convenience.</p>
+      <div class="pts up"><div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.6 1 4 13.6h6.6L8.8 23 20 9.8h-7z"/></svg><span>Quick <br>Response</span></div><div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="6.4" r="3.4"/><circle cx="4.6" cy="8.2" r="2.4"/><circle cx="19.4" cy="8.2" r="2.4"/><path d="M6.4 20v-3.6a5.6 5.6 0 0 1 11.2 0V20z"/><path d="M.6 18.4v-2.6a4 4 0 0 1 5.2-3.8 7 7 0 0 0-1 3.7v2.7zM23.4 18.4v-2.6a4 4 0 0 0-5.2-3.8 7 7 0 0 1 1 3.7v2.7z"/></svg><span>Expert <br>Consultation</span></div><div><i data-lucide="calendar-check"></i><span>Book a <br>Meeting</span></div></div>
+      
+    </div></div>
+    <svg class="wave" viewBox="0 0 1024 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22C120 4 230 8 380 20s360 8 644-14v24H0z" fill="currentColor"/></svg>
+  </section>
+
+  <section class="bk vs" style="--mt:18" id="booking">
+    <div class="inf reveal"><svg class="wv" viewBox="0 0 316 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62c50-18 96-2 140 8 80 18 100-60 176-70v92H0z" fill="#1d75f3"/><path d="M0 76c60-20 120 12 180 6S260 30 316 22v70H0z" fill="#1ba4f7" opacity=".6"/></svg>
+      <h2>Contact Information</h2>
+      <div class="row"><i data-lucide="map-pin"></i><div><b>Our Office</b>Bengaluru, Karnataka, India</div></div>
+      <div class="row"><i data-lucide="phone"></i><div><b>Phone</b><a href="tel:+919345895217">+91 93458 95217</a></div></div>
+      <div class="row"><i data-lucide="mail"></i><div><b>Email</b><a href="mailto:contactus@tekzow.com">contactus@tekzow.com</a></div></div>
+      <div class="row"><i data-lucide="clock"></i><div><b>Working Hours</b>Mon – Sat, 10:00 AM – 7:00 PM</div></div>
+      <div class="fo">Follow Us</div><div class="socials" data-social></div>
+    </div>
+    <div class="bkb reveal" style="--d:.1s">
+      <div class="bt" role="tablist" aria-label="How would you like to reach us?">
+        <button type="button" role="tab" data-tab="book" aria-selected="true" aria-controls="tab-book"><i data-lucide="calendar"></i>Book a Meeting</button>
+        <button type="button" role="tab" data-tab="message" aria-selected="false" aria-controls="tab-message" tabindex="-1"><i data-lucide="message-circle-more"></i>Send a Message</button>
+        <button type="button" role="tab" data-tab="quote" aria-selected="false" aria-controls="tab-quote" tabindex="-1"><i data-lucide="file-text"></i>Request a Quote</button>
+      </div>
+      <div class="bp" id="tab-book" role="tabpanel">
+        <div data-step="1">
+          <h2>Schedule a Meeting</h2><p>Choose a date and time that works for you. Our team will connect with you at the selected slot.</p>
+          <div class="cal2">
+            <div class="cal"><header><button type="button" id="cal-prev" aria-label="Previous month"><i data-lucide="chevron-left"></i></button><span id="cal-title" aria-live="polite"></span><button type="button" id="cal-next" aria-label="Next month"><i data-lucide="chevron-right"></i></button></header><div class="dg" id="cal-days"></div></div>
+            <div class="tim"><b>Select a Time</b><small>(GMT+05:30) India Standard Time</small><div class="sl" id="cal-slots"></div></div>
+          </div>
+          <p class="er" id="cal-error" role="alert"></p>
+          <button type="button" class="h-btn wide" id="cal-go">Book Meeting <i data-lucide="arrow-right"></i></button>
+        </div>
+        <div data-step="2" hidden>
+          <h2>Your Details</h2><div class="sum"><i data-lucide="calendar-check"></i><span data-slot></span><button type="button" data-back>Change</button></div>
+          <form id="book-form" novalidate><div class="fm"><div class="field"><input type="text" name="Name" placeholder="Your Name *" aria-label="Your Name" required autocomplete="name"></div><div class="field"><input type="tel" name="Phone" placeholder="Phone Number *" aria-label="Phone Number" required autocomplete="tel"></div><div class="field"><input type="email" name="Email" placeholder="Your Email *" aria-label="Your Email" required autocomplete="email"></div><div class="field"><select name="Service" aria-label="Service interested in"><option value="">Service Interested In</option><option>Web Development</option><option>Custom Application Development</option><option>Digital Marketing &amp; SEO</option><option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>Business Automation</option><option>B2B Solutions</option><option>Team Augmentation</option><option>White-Label Solutions</option><option>Tekzow Academy Courses</option><option>Tekzow StemHub Programs</option></select></div><div class="field full"><textarea name="Topic" placeholder="What would you like to discuss?" aria-label="What would you like to discuss?" ></textarea></div></div><p class="er" role="alert"></p><button class="h-btn wide" type="submit">Continue <i data-lucide="arrow-right"></i></button></form>
+        </div>
+        <div data-step="3" hidden>
+          <h2>One Last Step: Send Your Request</h2><div class="sum"><i data-lucide="calendar-check"></i><span data-slot></span><button type="button" data-back>Change</button></div>
+          <p style="margin-top:14px">Send the request in the way you prefer. In Google Calendar, press Save and choose to send the invitation. Our team will then confirm your slot.</p>
+          <div class="snd"><a class="h-btn" id="send-cal" target="_blank" rel="noopener" href="#"><i data-lucide="calendar-plus"></i>Google Calendar</a><a class="h-btn line" id="send-mail" href="#"><i data-lucide="mail"></i>Send by Email</a></div>
+        </div>
+      </div>
+      <div class="bp" id="tab-message" role="tabpanel" hidden>
+        <h2>Send a Message</h2><p>Tell us how we can help. Your email app will open with the message ready to send.</p>
+        <form data-mail="Website enquiry" novalidate><div class="fm"><div class="field"><input type="text" name="Name" placeholder="Your Name *" aria-label="Your Name" required autocomplete="name"></div><div class="field"><input type="tel" name="Phone" placeholder="Phone Number *" aria-label="Phone Number" required autocomplete="tel"></div><div class="field"><input type="email" name="Email" placeholder="Your Email *" aria-label="Your Email" required autocomplete="email"></div><div class="field"><select name="Service" aria-label="Service interested in"><option value="">Service Interested In</option><option>Web Development</option><option>Custom Application Development</option><option>Digital Marketing &amp; SEO</option><option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>Business Automation</option><option>B2B Solutions</option><option>Team Augmentation</option><option>White-Label Solutions</option><option>Tekzow Academy Courses</option><option>Tekzow StemHub Programs</option></select></div><div class="field full"><textarea name="Message" placeholder="Your Message *" aria-label="Your Message" required ></textarea></div></div><p class="er" role="alert"></p><button class="h-btn wide" type="submit">Send Message <i data-lucide="arrow-right"></i></button></form>
+      </div>
+      <div class="bp" id="tab-quote" role="tabpanel" hidden>
+        <h2>Request a Quote</h2><p>Share your project details. Your email app will open with the request ready to send.</p>
+        <form data-mail="Quote request" novalidate><div class="fm"><div class="field"><input type="text" name="Name" placeholder="Your Name *" aria-label="Your Name" required autocomplete="name"></div><div class="field"><input type="tel" name="Phone" placeholder="Phone Number *" aria-label="Phone Number" required autocomplete="tel"></div><div class="field"><input type="email" name="Email" placeholder="Your Email *" aria-label="Your Email" required autocomplete="email"></div><div class="field"><select name="Service" aria-label="Service interested in" required><option value="">Service Interested In *</option><option>Web Development</option><option>Custom Application Development</option><option>Digital Marketing &amp; SEO</option><option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>Business Automation</option><option>B2B Solutions</option><option>Team Augmentation</option><option>White-Label Solutions</option><option>Tekzow Academy Courses</option><option>Tekzow StemHub Programs</option></select></div><div class="field"><input type="text" name="Company" placeholder="Company Name" aria-label="Company Name" ></div><div class="field"><input type="text" name="Budget" placeholder="Approximate Budget" aria-label="Approximate Budget" ></div><div class="field full"><textarea name="Project details" placeholder="Project Details *" aria-label="Project Details" required ></textarea></div></div><p class="er" role="alert"></p><button class="h-btn wide" type="submit">Request Quote <i data-lucide="arrow-right"></i></button></form>
       </div>
     </div>
   </section>
 
-  <section class="w sec tight reach">
-    <div class="reveal">
-      <div class="row"><i data-lucide="map-pin"></i><div><b>Our Office</b><span>Bengaluru, Karnataka, India</span></div></div>
-      <div class="row"><i data-lucide="phone"></i><div><b>Phone</b><span><a href="tel:+919876543210">+91 98765 43210</a></span></div></div>
-      <div class="row"><i data-lucide="mail"></i><div><b>Email</b><span><a href="mailto:hello@tekzow.com">hello@tekzow.com</a></span></div></div>
-      <div class="row"><i data-lucide="clock"></i><div><b>Working Hours</b><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></div>
-      <div class="follow"><b>Follow Us</b><div class="socials" data-social></div></div>
-    </div>
-    <form class="box msg reveal" style="--d:.12s" data-validate novalidate data-success="Message sent! Our team will reach out within 24 hours.">
-        <h2>Send a Message</h2>
-        <div class="field"><input type="text" placeholder="Your Name *" aria-label="Your Name" required></div>
-        <div class="field"><input type="email" placeholder="Your Email *" aria-label="Your Email" required></div>
-        <div class="field"><input type="tel" placeholder="Phone Number" aria-label="Phone Number"></div>
-        <div class="field">
-          <select aria-label="Service interested in">
-            <option value="">Service Interested In</option>
-            <option>Web Development</option><option>Custom Applications</option><option>Digital Marketing &amp; SEO</option>
-            <option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>B2B Solutions</option>
-            <option>TekLMS Courses</option><option>STEMHub Programs</option>
-          </select>
-        </div>
-        <div class="field"><textarea placeholder="Project Details / Message *" aria-label="Project Details / Message" required></textarea></div>
-        <button class="h-btn" type="submit">Send Message <i data-lucide="arrow-right"></i></button>
-      </form>
+  <section class="pan1 vs" style="--mt:28"><div class="tr4" data-stagger><div><i data-lucide="target"></i><h3>Discuss Your Goals</h3><p>Share your ideas and requirements.</p></div><div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5 1.6 6.9 12 12.3l10.4-5.4z"/><path d="m3.9 10.6-2.3 1.2L12 17.2l10.4-5.4-2.3-1.2L12 14.8z"/><path d="m3.9 15.4-2.3 1.2L12 22l10.4-5.4-2.3-1.2L12 19.6z"/></svg><h3>Get the Right Solution</h3><p>We plan the best approach <br>for your needs.</p></div><div><i data-lucide="calendar-check"></i><h3>Plan &amp; Execute</h3><p>Turn your idea into <br>reality with our team.</p></div><div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="13" width="5" height="9" rx="1.2"/><rect x="9.5" y="8" width="5" height="14" rx="1.2"/><rect x="17" y="2" width="5" height="20" rx="1.2"/></svg><h3>Grow Together</h3><p>Long-term support for <br>your success.</p></div></div></section>
+
+  <section class="ofc vs" style="--mt:26">
+    <img class="reveal-zoom" src="assets/img/pages/o-office.webp" alt="Tekzow office building" loading="lazy">
+    <div class="reveal"><span class="pill">Our Office</span><h2>Visit Our Office</h2><div class="ad"><i data-lucide="map-pin"></i>Bengaluru, Karnataka, India</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Tekzow+Bengaluru+Karnataka+India" target="_blank" rel="noopener" class="h-btn line">Get Directions <i data-lucide="arrow-right"></i></a></div>
+    <a class="map reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Tekzow+Bengaluru+Karnataka+India" target="_blank" rel="noopener" aria-label="Open Tekzow in Google Maps"><svg viewBox="0 0 238 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="238" height="156" fill="#e9ebee"/><path d="M206 12h32v44l-26 14-22-16zM36 122l22-16 14 14-20 18z" fill="#c9ecd6"/><g stroke="#fff" fill="none"><path d="M-10 40 110-40M-10 100 190-30M-10 160 250-10M40 170 250 40M120 170 250 90" stroke-width="6"/><path d="M-10 20 150 170M30-10 210 170M90-10 250 140M160-10 250 70" stroke-width="7"/><path d="M-10 70 90 170M60-10 240 160M130-10 250 100M-10 130 220-20M80 170 250 65" stroke-width="2.500"/></g><path d="M0 150C40 120 20 80 60 60" stroke="#bcdcf7" stroke-width="3" fill="none"/><path d="M121 96c-9-13-15-20-15-28a15 15 0 0 1 30 0c0 8-6 15-15 28z" fill="#1d75f3"/><circle cx="121" cy="68" r="6" fill="#fff"/></svg></a>
   </section>
+
+  <section class="vs"><div class="cta reveal-zoom"><svg class="wv" viewBox="0 0 240 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92C70 84 96 62 128 36S196 0 240 4v88z" fill="#1ba4f7" opacity=".55"/><path d="M40 92c60-8 92-34 124-46s50-10 76-10v56z" fill="#1d8df5" opacity=".9"/></svg>
+    <div class="ic"><i data-lucide="headset"></i></div>
+    <div class="tx"><h2>Need Immediate Assistance?</h2><p>Talk to our team for quick support and project inquiries.</p></div>
+    <a href="tel:+919345895217" class="h-btn white cl"><i data-lucide="phone"></i><span>Call Now <br>+91 93458 95217</span></a>
+  </div></section>
+
 </main>
 
 <script src="assets/js/lucide.min.js"></script>
-<script src="assets/js/main.js?v=3"></script>
+<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/booking.js?v=1"></script>
 </body>
 </html>
