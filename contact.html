@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=4">
   <link rel="stylesheet" href="assets/css/inner.css?v=2">
-  <link rel="stylesheet" href="assets/css/pages.css?v=1">
+  <link rel="stylesheet" href="assets/css/pages.css?v=2">
 </head>
 <body class="lite" data-page="contact">
 
@@ -45,24 +45,9 @@
         <button type="button" role="tab" data-tab="quote" aria-selected="false" aria-controls="tab-quote" tabindex="-1"><i data-lucide="file-text"></i>Request a Quote</button>
       </div>
       <div class="bp" id="tab-book" role="tabpanel">
-        <div data-step="1">
-          <h2>Schedule a Meeting</h2><p>Choose a date and time that works for you. Our team will connect with you at the selected slot.</p>
-          <div class="cal2">
-            <div class="cal"><header><button type="button" id="cal-prev" aria-label="Previous month"><i data-lucide="chevron-left"></i></button><span id="cal-title" aria-live="polite"></span><button type="button" id="cal-next" aria-label="Next month"><i data-lucide="chevron-right"></i></button></header><div class="dg" id="cal-days"></div></div>
-            <div class="tim"><b>Select a Time</b><small>(GMT+05:30) India Standard Time</small><div class="sl" id="cal-slots"></div></div>
-          </div>
-          <p class="er" id="cal-error" role="alert"></p>
-          <button type="button" class="h-btn wide" id="cal-go">Book Meeting <i data-lucide="arrow-right"></i></button>
-        </div>
-        <div data-step="2" hidden>
-          <h2>Your Details</h2><div class="sum"><i data-lucide="calendar-check"></i><span data-slot></span><button type="button" data-back>Change</button></div>
-          <form id="book-form" novalidate><div class="fm"><div class="field"><input type="text" name="Name" placeholder="Your Name *" aria-label="Your Name" required autocomplete="name"></div><div class="field"><input type="tel" name="Phone" placeholder="Phone Number *" aria-label="Phone Number" required autocomplete="tel"></div><div class="field"><input type="email" name="Email" placeholder="Your Email *" aria-label="Your Email" required autocomplete="email"></div><div class="field"><select name="Service" aria-label="Service interested in"><option value="">Service Interested In</option><option>Web Development</option><option>Custom Application Development</option><option>Digital Marketing &amp; SEO</option><option>AI &amp; Automation</option><option>E-commerce Solutions</option><option>Business Automation</option><option>B2B Solutions</option><option>Team Augmentation</option><option>White-Label Solutions</option><option>Tekzow Academy Courses</option><option>Tekzow StemHub Programs</option></select></div><div class="field full"><textarea name="Topic" placeholder="What would you like to discuss?" aria-label="What would you like to discuss?" ></textarea></div></div><p class="er" role="alert"></p><button class="h-btn wide" type="submit">Continue <i data-lucide="arrow-right"></i></button></form>
-        </div>
-        <div data-step="3" hidden>
-          <h2>One Last Step: Send Your Request</h2><div class="sum"><i data-lucide="calendar-check"></i><span data-slot></span><button type="button" data-back>Change</button></div>
-          <p style="margin-top:14px">Send the request in the way you prefer. In Google Calendar, press Save and choose to send the invitation. Our team will then confirm your slot.</p>
-          <div class="snd"><a class="h-btn" id="send-cal" target="_blank" rel="noopener" href="#"><i data-lucide="calendar-plus"></i>Google Calendar</a><a class="h-btn line" id="send-mail" href="#"><i data-lucide="mail"></i>Send by Email</a></div>
-        </div>
+        <h2>Schedule a Meeting</h2><p>Choose a date and time that works for you. Can’t see the calendar? <a class="gl" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BGbg5T0gOpT7d7OQw4H8FRihVs--sl-sF2ESOvusBLuIuhJS161AT5B4Zu4zi7-xzjqHFz4XP?gv=true" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+        <!-- Google Calendar Appointment Scheduling -->
+        <iframe class="gcal" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BGbg5T0gOpT7d7OQw4H8FRihVs--sl-sF2ESOvusBLuIuhJS161AT5B4Zu4zi7-xzjqHFz4XP?gv=true" title="Book a meeting with Tekzow on Google Calendar" width="100%" height="600"></iframe>
       </div>
       <div class="bp" id="tab-message" role="tabpanel" hidden>
         <h2>Send a Message</h2><p>Tell us how we can help. Your email app will open with the message ready to send.</p>
@@ -93,6 +78,6 @@
 
 <script src="assets/js/lucide.min.js"></script>
 <script src="assets/js/main.js?v=5"></script>
-<script src="assets/js/booking.js?v=1"></script>
+<script src="assets/js/booking.js?v=2"></script>
 </body>
 </html>
